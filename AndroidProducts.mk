@@ -5,8 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_m51.mk
-
-COMMON_LUNCH_CHOICES := \
-    infinity_m51-userdebug \
-    infinity_m51-user
+    $(LOCAL_DIR)/lineage_m51.mk

@@ -4,9 +4,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Build Infinity-X with GApps by default; set WITH_GAPPS=false for Vanilla
-WITH_GAPPS ?= true
-
 # Inherit from m51 device
 $(call inherit-product, device/samsung/m51/device.mk)
 

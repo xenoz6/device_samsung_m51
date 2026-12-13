@@ -11,11 +11,7 @@ WITH_GAPPS ?= true
 $(call inherit-product, device/samsung/m51/device.mk)
 
 # Inherit Project Infinity-X product configuration
-$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
-
-# Maintainer & boot animation
-INFINITY_MAINTAINER := Arnav3078
-TARGET_BOOT_ANIMATION_RES := 1080
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := infinity_m51

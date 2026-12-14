@@ -8,7 +8,13 @@
 $(call inherit-product, device/samsung/m51/device.mk)
 
 # Inherit Project Infinity-X product configuration
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
+
+# Infinity-X stuff.                                          
+INFINITY_MAINTAINER := Xenoz
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_SUPPORTS_BLUR := true
+WITH_GAPPS := false
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := infinity_m51

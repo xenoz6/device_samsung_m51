@@ -10,6 +10,16 @@ $(call inherit-product, device/samsung/m51/device.mk)
 # Inherit Project Infinity-X product configuration
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Rising
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    RisingChipset="Snapdragon 730G" \
+    RisingMaintainer="Xenoz"
+
+RISING_MAINTAINER := Xenoz
+
+# Blur
+TARGET_ENABLE_BLUR := true
+
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_m51
 PRODUCT_DEVICE := m51
